@@ -1,4 +1,4 @@
-haus 0.31.3 with manifest v0.118  ·  a test version
+haus 0.36.0 with manifest v0.124  ·  a test version
 Cedric Niederhaus · Studio Niederhaus
 
 haus is a Mac app that holds Studio Niederhaus's tools. This test version opens one of them:
@@ -23,6 +23,8 @@ INSTALL
                                   (bind it to ⇧⌘M)
        Manifest ▸ Refresh grades  the same, every still grabbed again with the current grade
        Manifest ▸ Apply logs      the day's Livegrade / ZoeLog logs into the clips (see THE DAY'S LOGS)
+       Manifest ▸ Transcripts     Resolve's transcripts of the selected clips (or the open bin), in source
+                                  timecode, for manifest's Transcript (Wrap ▸ Transcript)
        haus                       the haus panel: every script in one window, and the logs folder
      haus copies these at every start and replaces them when a new haus brings new ones. They keep
      working when haus is closed. Nothing to set in Resolve's preferences: the scripts run from
@@ -64,6 +66,10 @@ TRY IT (on a throwaway Resolve project first)
   name, like GRAPHICS, gets the next free letter and shows up as an extra camera: rename it to
   _GRAPHICS, or leave it out in manifest: Setup ▸ Camera bins ▸ Exclude.
 
+  Your name on the PDFs: on haus's start page click Studio (at the bottom) and fill in the studio,
+  your DIT name and email. Every PDF manifest makes carries them at the foot of each page, so the
+  client knows whom to contact. (Outside haus: manifest's Setup has the same fields.)
+
   Back up (in the library) writes a zip of every report into "manifest backups", checked file by
   file. Restore puts a backup back; it never writes over a report you have, it puts it beside it.
 
@@ -94,7 +100,7 @@ THE CHECK
 
 
 THE SETTINGS FILE
-  haus keeps its few settings (where the main folder is, the studio and DIT names) in
+  haus keeps its few settings (where the main folder is, the studio, the DIT name and email) in
        ~/Library/Application Support/haus/settings.json
   The Resolve scripts read it too. Leave it there. Deleted, the main folder goes back to
   Movies/haus; nothing else is lost.
