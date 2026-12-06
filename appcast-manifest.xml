@@ -3,6 +3,15 @@
   <channel>
     <title>haus (manifest)</title>
     <item>
+      <title>0.36.0 · manifest v0.126</title>
+      <pubDate>Sat, 05 Dec 2026 21:09:35 -0500</pubDate>
+      <sparkle:version>202612052108</sparkle:version>
+      <sparkle:shortVersionString>0.36.0 · manifest v0.126</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>haus 0.36.0 with manifest v0.126</p><p>New: the Transcript. Run Workspace ▸ Scripts ▸ Manifest ▸ Transcripts in Resolve on the clips with sound, then Wrap ▸ Transcript in manifest: search it, name the speakers, print it (source timecode). Your name, email and studio at the foot of every PDF: set them in haus&#x27;s Studio… (or manifest&#x27;s Setup). Also: a new report is named after the project open in Resolve; on covers the logo sits above the title and DIT has its own line.</p>]]></description>
+      <enclosure url="https://raw.githubusercontent.com/Ceduric/haus-releases/main/manifest/haus-0.36.0-manifest-v0.126-202612052108.dmg" length="2704214" type="application/octet-stream" sparkle:edSignature="tHHbqDAo8G6sPZmzdRAUDWArt2QevhlaqfE8wGb4qtJdzXzbnFdt4LbvOjZRwKJ4XRtT5cSpHFFST1h0jBdeCA=="/>
+    </item>
+    <item>
       <title>0.36.0 · manifest v0.125</title>
       <pubDate>Sat, 05 Dec 2026 18:39:05 -0500</pubDate>
       <sparkle:version>202612051837</sparkle:version>

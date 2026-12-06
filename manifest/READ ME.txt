@@ -1,4 +1,4 @@
-haus 0.36.0 with manifest v0.125  ·  a test version
+haus 0.36.0 with manifest v0.126  ·  a test version
 Cedric Niederhaus · Studio Niederhaus
 
 haus is a Mac app that holds Studio Niederhaus's tools. This test version opens one of them:
