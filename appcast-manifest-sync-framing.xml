@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>haus (manifest-sync-framing)</title>
+    <item>
+      <title>0.48.0 · manifest v0.138, sync v0.05 and framing v0.09.2</title>
+      <pubDate>Sun, 13 Dec 2026 23:47:58 -0500</pubDate>
+      <sparkle:version>202612132346</sparkle:version>
+      <sparkle:shortVersionString>0.48.0 · manifest v0.138, sync v0.05 and framing v0.09.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>haus 0.48.0 with manifest v0.138, sync v0.05 and framing v0.09.2</p><p>New: sync puts the production sound into the dailies as the day goes, paired by timecode and checked against the camera&#x27;s scratch track. New: framing crops stills to a framing chart&#x27;s guides and resizes them to sRGB. manifest is updated to v0.138.</p>]]></description>
+      <enclosure url="https://raw.githubusercontent.com/Ceduric/haus-releases/main/manifest-sync-framing/haus-0.48.0-manifest-v0.138-sync-v0.05-framing-v0.09.2-202612132346.dmg" length="55516983" type="application/octet-stream" sparkle:edSignature="i3x0oGRBPg5FumlplMhc4CWpFHO1w1IJ8BP+60oE+ZvIa+mjz5PdvOmv3+StiSmnTuU4/PkFnwm/eP7Fx2KbAQ=="/>
+    </item>
+  </channel>
+</rss>
